@@ -1,13 +1,13 @@
-📰 o banco MySQL está presente em sitejogos.sql
-
-
 <div align="center">
-  
-  ![Perdendo](imgDeco/PERDENDOLogo.webp)
-
+  <img src="readmeImg/vermelho.png" width="300">
 </div>
 
-<img src="https://skillicons.dev/icons?i=php,supabase,postgres" width="150" alt="My Skills" />
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,supabase,postgres" width="150" alt="My Skills" />
+  </a>
+</p>
 
 ----
 
@@ -48,5 +48,5 @@ https://youtu.be/0Y9OZ0vc1SU?si=EbBe4ml6NtzqqM16&t=164.
 
 você também pode criar seu próprio banco de dados usando o supabase (em postgres) Segue anexo de um video https://www.youtube.com/watch?v=qr8oktrtqq0
 
-
+📰 o banco MySQL está presente em sitejogos.sql
 
