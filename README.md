@@ -7,7 +7,7 @@
 
 </div>
 
-<img src="https://skillicons.dev/icons?i=php,supabase" width="150" alt="My Skills" />
+<img src="https://skillicons.dev/icons?i=php,supabase,postgres" width="150" alt="My Skills" />
 
 ----
 
