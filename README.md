@@ -7,7 +7,7 @@
 
 </div>
 
-<img src="https://skillicons.dev/icons?i=php,supabase" width="150" alt="My Skills" />
+<img src="https://skillicons.dev/icons?i=php,supabase,postgres" width="150" alt="My Skills" />
 
 ----
 
@@ -41,6 +41,12 @@ O PHP pode ser misturado com HTML dentro de um mesmo arquivo, permitindo criar p
 
 ---
 
+Rodar o projeto:
+
+para rodar o projeto você deve ter o wamp/ xampp instalado no seu pc pra habilitar seu pc a servir a página, você também vai precisar de um banco de dados no supabase.
+https://youtu.be/0Y9OZ0vc1SU?si=EbBe4ml6NtzqqM16&t=164.
+
+você também pode criar seu próprio banco de dados usando o supabase (em postgres) Segue anexo de um video https://www.youtube.com/watch?v=qr8oktrtqq0
 
 
 
