@@ -2,10 +2,9 @@
   <img src="readmeImg/vermelho.png" width="300">
 </div>
 
-
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,supabase,postgres" width="150" alt="My Skills" />
+    <img src="https://skillicons.dev/icons?i=php,supabase,postgres" width="180" alt="My Skills" />
   </a>
 </p>
 
