@@ -10,9 +10,17 @@
 
 ----
 
+<a href="https://google.com" target="_blank">
+  <img src="readmeImg/cursoPhp.jpg"
+       width="300"
+       align="right"
+       alt="Imagem clicável">
+</a>
 
 A Perdendo é uma loja fictícia de jogos virtuais, fiz ela estudando através do curso do gustavo guanabara de PHP,
 no curso aprendi muitos conceitos importantes como
+
+
 
 funcionamento de https,
 como um servidor responde a uma chamada de cliente,
@@ -20,10 +28,20 @@ respostas 404,403... e metodos get, put...
 Integração e organização de informações utilizando banco de dados MySQL.
 Recebimento e tratamento de dados enviados através de formulários.
 Manipulação de variáveis, constantes, tipos de dados e strings.
+
+<a href="https://google.com" target="_blank">
+  <img src="https://i.etsystatic.com/iap/69b794/6546212980/iap_300x300.6546212980_h90vtz8w.jpg?version=0"
+       width="140"
+       align="left"
+       alt="Imagem clicável">
+</a>
+
 Implementação de CRUD, operações de criação, leitura, atualização e exclusão de registros em um banco de dados.
 Segurança contra SQL Injection, compreensão de vulnerabilidades que permitem a usuários mal-intencionados inserir comandos SQL indevidos através de campos de entrada.
 Sessions, mecanismo utilizado para armazenar informações temporárias de um usuário entre diferentes requisições, como manter seu estado de autenticação durante a navegação.
 Prepared Statements, utilização de consultas SQL parametrizadas, separando os comandos SQL dos dados recebidos, ajudando a prevenir ataques de SQL Injection.
+
+
 
 ---
 
