@@ -47,14 +47,18 @@ Prepared Statements, utilização de consultas SQL parametrizadas, separando os 
 <div align="center">
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/PHP-logo.svg/3840px-PHP-logo.svg.png?utm_source=pt.wikiversity.org&utm_campaign=index&utm_content=thumbnail" width="200">
 </div>
+
 O PHP é uma linguagem server-side, ou seja ela funciona do lado do servidor e _echoa_ apenas o html para o cliente quando ele acessa.
 
 O navegador não recebe o código PHP em si, mas sim a resposta que o servidor produziu. Geralmente essa resposta é HTML, mas também pode ser JSON, texto e outros formatos.
 
 O PHP pode ser misturado com HTML dentro de um mesmo arquivo, permitindo criar páginas dinâmicas, onde o conteúdo muda de acordo com informações recebidas pelo servidor.
 
-<img src="readmeImg/image.png" width="250" alt="EclairWeb">
+[Vídeo sobre como o php funciona](https://youtu.be/qFLWokqyYb4?si=ULOQOFOyEUU1MIBV&t=184)
 
+<div align="center">
+<img src="readmeImg/image.png" width="550" alt="EclairWeb">
+</div>
 
 ---
 
