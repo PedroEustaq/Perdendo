@@ -135,7 +135,7 @@ PHP can be mixed with HTML within the same file, allowing developers to create d
 ---
 
 <div align="center">
-  <img src="readmeImg/RodaProjeto.jpg" width="200">
+  <img src="readmeImg/RunProject.jpg" width="200">
 </div>
 
 To run the project, you must have [WAMP/XAMPP installed](https://youtu.be/0Y9OZ0vc1SU?si=EbBe4ml6NtzqqM16&t=164.) on your computer to enable it to serve the web page. You will also need a [database on Supabase]().
