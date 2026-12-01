@@ -18,16 +18,17 @@
 </a>
 
 A Perdendo é uma loja fictícia de jogos virtuais, fiz ela estudando através do curso do gustavo guanabara de PHP,
-no curso aprendi muitos conceitos importantes como
+no curso aprendi muitos conceitos importantes como:
 
 
 
-funcionamento de https,
-como um servidor responde a uma chamada de cliente,
-respostas 404,403... e metodos get, put...
-Integração e organização de informações utilizando banco de dados MySQL.
-Recebimento e tratamento de dados enviados através de formulários.
-Manipulação de variáveis, constantes, tipos de dados e strings.
+- Funcionamento dos protocolos HTTP e HTTPS.
+- Comunicação entre cliente e servidor e processamento de requisições.
+- Códigos de resposta HTTP, como 404 e 403.
+- Métodos HTTP, como GET, POST e PUT.
+- Integração e organização de informações utilizando o banco de dados MySQL.
+- Recebimento e tratamento de dados enviados por formulários.
+- Manipulação de variáveis, constantes, tipos de dados e strings.
 
 <a href="https://google.com" target="_blank">
   <img src="https://i.etsystatic.com/iap/69b794/6546212980/iap_300x300.6546212980_h90vtz8w.jpg?version=0"
