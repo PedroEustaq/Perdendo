@@ -44,9 +44,9 @@ Prepared Statements, utilização de consultas SQL parametrizadas, separando os 
 
 
 ---
-
-#PHP
-
+<div align="center">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/PHP-logo.svg/3840px-PHP-logo.svg.png?utm_source=pt.wikiversity.org&utm_campaign=index&utm_content=thumbnail" width="200">
+</div>
 O PHP é uma linguagem server-side, ou seja ela funciona do lado do servidor e _echoa_ apenas o html para o cliente quando ele acessa.
 
 O navegador não recebe o código PHP em si, mas sim a resposta que o servidor produziu. Geralmente essa resposta é HTML, mas também pode ser JSON, texto e outros formatos.
@@ -62,10 +62,10 @@ O PHP pode ser misturado com HTML dentro de um mesmo arquivo, permitindo criar p
   <img src="readmeImg/RodaProjeto.jpg" width="200">
 </div>
 
-para rodar o projeto você deve ter o wamp/ xampp instalado no seu pc pra habilitar seu pc a servir a página, você também vai precisar de um banco de dados no supabase.
-https://youtu.be/0Y9OZ0vc1SU?si=EbBe4ml6NtzqqM16&t=164.
+Para rodar o projeto você deve ter o [wamp/xampp instalado](https://youtu.be/0Y9OZ0vc1SU?si=EbBe4ml6NtzqqM16&t=164.) no seu pc pra habilitar seu pc a servir a página, você também vai precisar de um [banco de dados no supabase]().
 
-você também pode criar seu próprio banco de dados usando o supabase (em postgres) Segue anexo de um video https://www.youtube.com/watch?v=qr8oktrtqq0
+
+Você também pode criar seu próprio banco de dados usando o supabase (em postgres) Segue anexo de um video [aqui](https://www.youtube.com/watch?v=qr8oktrtqq0)
 
 📰 o banco MySQL está presente em sitejogos.sql
 
