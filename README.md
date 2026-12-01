@@ -67,7 +67,5 @@ Para rodar o projeto você deve ter o [wamp/xampp instalado](https://youtu.be/0Y
 
 Você também pode criar seu próprio banco de dados usando o supabase (em postgres)
 
-<br>
-
 Segue anexo de um video [aqui](https://www.youtube.com/watch?v=qr8oktrtqq0) - 📰 o banco MySQL está presente em sitejogos.sql
 
