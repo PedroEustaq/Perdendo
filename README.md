@@ -40,7 +40,6 @@ no curso aprendi muitos conceitos importantes como:
 - Implementação de CRUD (Create, Read, Update e Delete), envolvendo operações de criação, leitura, atualização e exclusão de registros em um banco de dados.
 - Segurança contra SQL Injection, compreensão de vulnerabilidades que permitem a inserção de comandos SQL maliciosos por meio de campos de entrada.
 - Gerenciamento de Sessions, utilizadas para armazenar informações temporárias de usuários entre diferentes requisições, como o estado de autenticação durante a navegação.
-- Utilização de Prepared Statements, consultas SQL parametrizadas que separam os comandos SQL dos dados recebidos, ajudando a prevenir ataques de SQL Injection.
 
 
 
