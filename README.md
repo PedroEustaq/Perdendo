@@ -65,7 +65,9 @@ O PHP pode ser misturado com HTML dentro de um mesmo arquivo, permitindo criar p
 Para rodar o projeto você deve ter o [wamp/xampp instalado](https://youtu.be/0Y9OZ0vc1SU?si=EbBe4ml6NtzqqM16&t=164.) no seu pc pra habilitar seu pc a servir a página, você também vai precisar de um [banco de dados no supabase]().
 
 
-Você também pode criar seu próprio banco de dados usando o supabase (em postgres) Segue anexo de um video [aqui](https://www.youtube.com/watch?v=qr8oktrtqq0)
+Você também pode criar seu próprio banco de dados usando o supabase (em postgres)
 
-📰 o banco MySQL está presente em sitejogos.sql
+<br>
+
+Segue anexo de um video [aqui](https://www.youtube.com/watch?v=qr8oktrtqq0) - 📰 o banco MySQL está presente em sitejogos.sql
 
