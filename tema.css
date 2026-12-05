@@ -1,0 +1,686 @@
+/* =========================================================
+   PERDENDO — TEMA ESCURO
+   Ativado por html[data-theme="dark"].
+   A versão clara permanece como padrão original do projeto.
+========================================================= */
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --tema-fundo: #101318;
+    --tema-superficie: #191e26;
+    --tema-superficie-2: #202733;
+    --tema-borda: #303946;
+    --tema-texto: #edf1f6;
+    --tema-texto-suave: #aab4c1;
+    --tema-input: #141922;
+}
+
+html[data-theme="dark"] body {
+    background-color: var(--tema-fundo);
+    color: var(--tema-texto);
+}
+
+/* Cabeçalho e navegação */
+html[data-theme="dark"] .cabecalho {
+    background: #191e26;
+    color: var(--tema-texto);
+    box-shadow: 0 2px 14px rgba(0, 0, 0, .32);
+}
+
+html[data-theme="dark"] header a {
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] header a:hover {
+    background: #29313d;
+    color: #ff6974;
+}
+
+html[data-theme="dark"] .pesquisa {
+    background: #252d38;
+    border-color: #35404e;
+}
+
+html[data-theme="dark"] .pesquisa:hover {
+    background: #2c3643;
+}
+
+html[data-theme="dark"] .pesquisa > input {
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .pesquisa > input::placeholder {
+    color: #9aa6b4;
+}
+
+html[data-theme="dark"] .pesquisa__botao {
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .login {
+    background: #252d38;
+    border-color: #35404e;
+}
+
+html[data-theme="dark"] .login:hover {
+    background: #2c3643;
+}
+
+html[data-theme="dark"] .usuario-logado > strong {
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .usuario-logado > small {
+    color: var(--tema-texto-suave);
+}
+
+html[data-theme="dark"] .idioma-toggle {
+    background: #252d38;
+    border-color: #3b4654;
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .idioma-toggle:hover {
+    background: #303b49;
+    border-color: #596779;
+    color: #ff828a;
+}
+
+html[data-theme="dark"] .menu-mobile-painel {
+    background: #191e26;
+    border-color: #303946;
+    box-shadow: 0 14px 22px rgba(0, 0, 0, .35);
+}
+
+html[data-theme="dark"] .mobile-nav a {
+    background: #252d38;
+    border-color: #35404e;
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .mobile-nav a:hover {
+    background: #303b49;
+    color: #ff828a;
+}
+
+/* Botão de tema: compacto e igual nos dois pontos do cabeçalho. */
+.cabecalho .tema-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 38px;
+    width: 38px;
+    min-width: 38px;
+    height: 38px;
+    min-height: 38px;
+    margin: 0;
+    padding: 0;
+    border: 1px solid #dedede;
+    border-radius: 50%;
+    background: #fff;
+    color: #303030;
+    box-shadow: none;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    transition: background .2s ease, border-color .2s ease, color .2s ease, transform .2s ease;
+}
+
+.cabecalho .tema-toggle:hover {
+    background: #f2f2f2;
+    border-color: #c9c9c9;
+    color: #e60012;
+    transform: translateY(-1px);
+}
+
+.cabecalho .tema-toggle:focus-visible {
+    outline: 3px solid rgba(230, 0, 18, .3);
+    outline-offset: 3px;
+}
+
+.tema-icone {
+    display: block;
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.tema-icone--sol {
+    display: none;
+}
+
+html[data-theme="dark"] .cabecalho .tema-toggle {
+    background: #252d38;
+    border-color: #465364;
+    color: #f4d477;
+}
+
+html[data-theme="dark"] .cabecalho .tema-toggle:hover {
+    background: #303b49;
+    border-color: #68788c;
+    color: #ffe39a;
+}
+
+html[data-theme="dark"] .tema-icone--lua {
+    display: none;
+}
+
+html[data-theme="dark"] .tema-icone--sol {
+    display: block;
+}
+
+.tema-toggle--mobile {
+    display: none !important;
+}
+
+.tema-toggle--desktop {
+    display: inline-flex !important;
+}
+
+/* Textos, cards e seções da Central */
+html[data-theme="dark"] .EmDestaque {
+    border-top-color: #3b4653;
+}
+
+html[data-theme="dark"] .EmDestaque h1,
+html[data-theme="dark"] .EmDestaque .NomeJogo,
+html[data-theme="dark"] .EmDestaque .NomeNota h2 {
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .EmDestaque .Jogo,
+html[data-theme="dark"] .Jogo {
+    background: var(--tema-superficie);
+    border-color: var(--tema-borda);
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .EmDestaque .InfoJogo {
+    background: var(--tema-superficie);
+}
+
+html[data-theme="dark"] .EmDestaque .DataProd,
+html[data-theme="dark"] .DataProd {
+    color: var(--tema-texto-suave);
+}
+
+html[data-theme="dark"] .Gift {
+    background: linear-gradient(135deg, #191e26, #222a35);
+    border-top-color: #46515f;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, .28);
+}
+
+html[data-theme="dark"] .giftText h2 {
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .giftText p,
+html[data-theme="dark"] .giftInfo span {
+    color: var(--tema-texto-suave);
+}
+
+html[data-theme="dark"] .btnSecundario {
+    background: #2b3441;
+    color: var(--tema-texto);
+    border: 1px solid #46515f;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .22);
+}
+
+html[data-theme="dark"] .btnSecundario:hover {
+    background: #354152;
+}
+
+html[data-theme="dark"] .console-section {
+    border-top-color: #3b4653;
+}
+
+/* Catálogo, filtros e pesquisa lateral */
+html[data-theme="dark"] .Market .filtros {
+    background: rgba(25, 30, 38, .96);
+    border-color: #303946;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .28), inset 0 1px rgba(255, 255, 255, .035);
+}
+
+html[data-theme="dark"] .Market .filtros h2,
+html[data-theme="dark"] .Market .card h3 {
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .Market .filtros h3,
+html[data-theme="dark"] .Market .card p {
+    color: var(--tema-texto-suave);
+}
+
+html[data-theme="dark"] .Market .filtros label:hover {
+    background: #29313d;
+}
+
+html[data-theme="dark"] .Market .card {
+    background: var(--tema-superficie);
+    border-color: var(--tema-borda);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .22);
+}
+
+html[data-theme="dark"] .Market .card:hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .4);
+}
+
+html[data-theme="dark"] .Market .card-info {
+    background: var(--tema-superficie);
+}
+
+html[data-theme="dark"] .Market .campoBusca {
+    background: #141922;
+    border-color: #35404e;
+}
+
+html[data-theme="dark"] .Market .campoBusca:hover {
+    background: #202936;
+}
+
+html[data-theme="dark"] .Market .campoBusca:focus-within {
+    background: #141922;
+    border-color: #e60012;
+}
+
+html[data-theme="dark"] .Market .campoBusca input {
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .Market .campoBusca input::placeholder {
+    color: #9aa6b4;
+}
+
+html[data-theme="dark"] .Market .filtros select {
+    background-color: #252d38;
+    border: 1px solid #3b4654;
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .Market .filtros select option {
+    background: #202733;
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .valorNota {
+    background: #252d38;
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .catalogo-vazio {
+    background: #191e26;
+    border-color: #303946;
+    color: var(--tema-texto-suave);
+}
+
+html[data-theme="dark"] .catalogo-erro {
+    background: #2a1c20;
+    border-color: #63333b;
+    color: #ffb6bd;
+}
+
+/* Detalhes do jogo */
+html[data-theme="dark"] body.pagina-produto {
+    background-color: #0c1016;
+    background-image:
+        linear-gradient(rgba(8, 11, 16, .78), rgba(8, 11, 16, .9)),
+        var(--fundo);
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .produto-card {
+    background: rgba(25, 30, 38, .97);
+    border-color: #303946;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, .38);
+}
+
+html[data-theme="dark"] .produto-direita {
+    background: transparent;
+    border-left-color: #35404e;
+    border-top-color: #35404e;
+}
+
+html[data-theme="dark"] .produto-direita h1,
+html[data-theme="dark"] .produto-preco,
+html[data-theme="dark"] .produto-dados strong,
+html[data-theme="dark"] .breadcrumb a,
+html[data-theme="dark"] .breadcrumb .pagina-atual {
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .produto-descricao {
+    color: #c4ccd6;
+}
+
+html[data-theme="dark"] .breadcrumb {
+    color: #9aa6b4;
+}
+
+html[data-theme="dark"] .breadcrumb a:hover {
+    color: #ff6974;
+}
+
+html[data-theme="dark"] .produto-imagem-principal {
+    background: #151b24;
+    border-color: #303946;
+}
+
+html[data-theme="dark"] .miniatura {
+    background: #202733;
+    border-color: #3b4654;
+}
+
+html[data-theme="dark"] .produto-dados div {
+    background: #202733;
+    border-color: #35404e;
+}
+
+html[data-theme="dark"] .produto-dados span {
+    color: #aab4c1;
+}
+
+html[data-theme="dark"] .btn-secundario {
+    background: #252d38;
+    border-color: #465364;
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .btn-secundario:hover {
+    background: #303b49;
+}
+
+html[data-theme="dark"] .tag-destaque {
+    background: #252d38;
+    color: #c0cad6;
+}
+
+html[data-theme="dark"] .acoes-admin a {
+    background: #252d38;
+    border-color: #465364;
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .acoes-admin a .material-icons {
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .produto-direita input[type="text"],
+html[data-theme="dark"] .produto-direita input[type="number"],
+html[data-theme="dark"] .produto-direita textarea {
+    background: #141922;
+    border-color: #3b4654;
+    color: var(--tema-texto);
+}
+
+/* Login, cadastro e edição da conta */
+html[data-theme="dark"] #formLogin,
+html[data-theme="dark"] .form-usuario,
+html[data-theme="dark"] #tableedit {
+    background: #191e26;
+    border: 1px solid #303946;
+    color: var(--tema-texto);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .35);
+}
+
+html[data-theme="dark"] #formLogin h1,
+html[data-theme="dark"] #formLogin span,
+html[data-theme="dark"] .form-usuario label,
+html[data-theme="dark"] #corpo h1,
+html[data-theme="dark"] #tableedit h5 {
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] #formLogin input[type="text"],
+html[data-theme="dark"] #formLogin input[type="password"],
+html[data-theme="dark"] .form-usuario input,
+html[data-theme="dark"] .form-usuario select,
+html[data-theme="dark"] #tableedit input[type="text"],
+html[data-theme="dark"] #tableedit input[type="password"] {
+    background: #141922;
+    border-color: #3b4654;
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] #formLogin input::placeholder,
+html[data-theme="dark"] .form-usuario input::placeholder {
+    color: #9aa6b4;
+}
+
+html[data-theme="dark"] #formLogin input[type="text"]:focus,
+html[data-theme="dark"] #formLogin input[type="password"]:focus {
+    border-color: #8580ff;
+    box-shadow: 0 0 0 3px rgba(133, 128, 255, .16);
+}
+
+html[data-theme="dark"] .login-aviso {
+    background: #40391f;
+    color: #f5e7ad;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .3);
+}
+
+html[data-theme="dark"] .login-aviso::before {
+    border-color: transparent transparent #665a2f transparent;
+}
+
+/* Mensagens e notificações mantêm contraste em ambos os temas. */
+html[data-theme="dark"] .mensagem.erro {
+    background: #301e23;
+    border-color: #63333b;
+    border-left-color: #ff6877;
+    color: #ffc2c8;
+}
+
+html[data-theme="dark"] .mensagem.sucesso {
+    background: #192d25;
+    border-color: #315b46;
+    border-left-color: #4ac486;
+    color: #b8f0d0;
+}
+
+html[data-theme="dark"] .mensagem.aviso {
+    background: #332b1a;
+    border-color: #62502a;
+    border-left-color: #e9b949;
+    color: #f8dfa0;
+}
+
+html[data-theme="dark"] .notificacao-toast {
+    background: #202733;
+    border-color: #3b4654;
+    color: var(--tema-texto);
+    box-shadow: 0 12px 34px rgba(0, 0, 0, .45);
+}
+
+html[data-theme="dark"] .notificacao-toast__fechar {
+    color: #b7c0cb;
+}
+
+html[data-theme="dark"] .notificacao-toast__fechar:hover {
+    background: #35404e;
+    color: #fff;
+}
+
+html[data-theme="dark"] .estado-pagina .mensagem__texto h1 {
+    color: inherit;
+}
+
+html[data-theme="dark"] .estado-voltar {
+    background: #202733;
+    border-color: #3b4654;
+    color: var(--tema-texto);
+}
+
+html[data-theme="dark"] .estado-voltar:hover {
+    background: #2b3542;
+    border-color: #536174;
+}
+
+/* Modo escuro também respeita os fundos globais nas telas de conta. */
+html[data-theme="dark"] body:has(.form-usuario),
+html[data-theme="dark"] body:has(#formEditarConta) {
+    background: #101318;
+}
+
+html[data-theme="dark"] body:has(#formLogin) {
+    background: linear-gradient(135deg, #0d1015, #191e26);
+}
+
+/* Rodapé e estados menores */
+html[data-theme="dark"] footer {
+    background: #090c10;
+    color: #cbd3dd;
+}
+
+@media (max-width: 760px) {
+    .tema-toggle--desktop {
+        display: none !important;
+    }
+
+    .cabecalho .tema-toggle--mobile {
+        display: inline-flex !important;
+        order: 2;
+        margin-left: auto;
+    }
+
+    .cabecalho .menu-mobile-toggle {
+        order: 3;
+        margin-left: 8px;
+    }
+
+    html[data-theme="dark"] .cabecalho {
+        background: #191e26;
+    }
+
+    html[data-theme="dark"] .menu-mobile-painel {
+        background: #191e26;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cabecalho .tema-toggle {
+        transition: none;
+    }
+}
+
+
+@media (max-width: 760px) {
+    .cabecalho .menu-esquerda {
+        order: 1;
+    }
+
+    .cabecalho .tema-toggle--mobile {
+        order: 2;
+        margin-left: auto;
+    }
+
+    .cabecalho .menu-mobile-toggle {
+        order: 3;
+        margin-left: 8px;
+    }
+
+    .cabecalho .menu-mobile-painel {
+        order: 4;
+    }
+}
+
+html[data-theme="dark"] .login > img {
+    filter: brightness(0) invert(.88);
+}
+
+html[data-theme="dark"] .pesquisa__botao img {
+    filter: brightness(.88) invert(.8);
+}
+
+html[data-theme="dark"] body.pagina-erro {
+    background: #101318;
+}
+
+/* Ajustes finais de contraste: neutralizam fundos claros de estilos antigos. */
+html[data-theme="dark"] .cabecalho .pesquisa,
+html[data-theme="dark"] .cabecalho .login,
+html[data-theme="dark"] .cabecalho .idioma-toggle,
+html[data-theme="dark"] .cabecalho .tema-toggle {
+    background-color: #252d38 !important;
+    border-color: #465364 !important;
+}
+
+html[data-theme="dark"] .cabecalho .pesquisa:hover,
+html[data-theme="dark"] .cabecalho .login:hover,
+html[data-theme="dark"] .cabecalho .idioma-toggle:hover,
+html[data-theme="dark"] .cabecalho .tema-toggle:hover {
+    background-color: #303b49 !important;
+}
+
+html[data-theme="dark"] .cabecalho a {
+    color: #edf1f6 !important;
+}
+
+html[data-theme="dark"] .cabecalho a:hover {
+    color: #ff828a !important;
+}
+
+html[data-theme="dark"] .Market aside.filtros:not(.--promocional),
+html[data-theme="dark"] .Market .filtros:not(.--promocional) {
+    background: #191e26 !important;
+    border-color: #303946 !important;
+    color: #edf1f6 !important;
+}
+
+html[data-theme="dark"] .Market .filtros.--promocional {
+    background-color: #c90010 !important;
+    color: #fff !important;
+}
+
+html[data-theme="dark"] .Market .card,
+html[data-theme="dark"] .Market .card-info {
+    background: #191e26 !important;
+    border-color: #303946 !important;
+}
+
+html[data-theme="dark"] .Market .card h3,
+html[data-theme="dark"] .Market .filtros h2 {
+    color: #edf1f6 !important;
+}
+
+html[data-theme="dark"] .Market .card p,
+html[data-theme="dark"] .Market .filtros h3 {
+    color: #aab4c1 !important;
+}
+
+html[data-theme="dark"] .Market .campoBusca,
+html[data-theme="dark"] .Market .filtros select,
+html[data-theme="dark"] .Market .filtros input:not([type="range"]) {
+    background-color: #141922 !important;
+    border-color: #3b4654 !important;
+    color: #edf1f6 !important;
+}
+
+html[data-theme="dark"] #formLogin,
+html[data-theme="dark"] .form-usuario,
+html[data-theme="dark"] #tableedit {
+    background: #191e26 !important;
+    border-color: #303946 !important;
+}
+
+html[data-theme="dark"] #formLogin input,
+html[data-theme="dark"] .form-usuario input,
+html[data-theme="dark"] .form-usuario select,
+html[data-theme="dark"] #tableedit input {
+    background-color: #141922 !important;
+    border-color: #3b4654 !important;
+    color: #edf1f6 !important;
+}
+
+html[data-theme="dark"] .produto-card {
+    background: rgba(25, 30, 38, .97) !important;
+    border-color: #303946 !important;
+}
+
+html[data-theme="dark"] .produto-dados div {
+    background: #202733 !important;
+    border-color: #35404e !important;
+}

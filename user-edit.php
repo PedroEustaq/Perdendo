@@ -98,6 +98,7 @@ if (!$reg) {
     </style>
     <link rel="stylesheet" href="cabecalho.css">
     <link rel="stylesheet" href="mobile.css">
+    <link rel="stylesheet" href="tema.css">
 </head>
 <body>
     <?php require_once "cabecalho.php"; ?>

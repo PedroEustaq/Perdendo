@@ -61,6 +61,7 @@ function renderizarErroPagina($tipo = "server")
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>' . htmlspecialchars($titulo, ENT_QUOTES, "UTF-8") . ' | Perdendo</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="tema.css">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 <body class="pagina-erro">
@@ -78,6 +79,7 @@ function renderizarErroPagina($tipo = "server")
         </a>
     </main>
     <script src="i18n.js" defer></script>
+    <script src="tema.js" defer></script>
 </body>
 </html>';
 

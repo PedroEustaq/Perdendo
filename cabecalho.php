@@ -27,6 +27,22 @@ $buscaCabecalho = (
         <span></span>
     </button>
 
+    <button
+        type="button"
+        class="tema-toggle tema-toggle--mobile"
+        data-theme-toggle
+        aria-label="Ativar modo escuro"
+        title="Ativar modo escuro"
+        aria-pressed="false">
+        <svg class="tema-icone tema-icone--lua" data-theme-icon="moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"></path>
+        </svg>
+        <svg class="tema-icone tema-icone--sol" data-theme-icon="sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+        </svg>
+    </button>
+
     <div class="menu-mobile-painel" id="menuMobile">
         <nav class="mobile-nav" aria-label="Navegação principal">
             <a href="index.php">
@@ -89,8 +105,24 @@ $buscaCabecalho = (
                 <span class="idioma-toggle__code" aria-hidden="true">EN</span>
                 <span class="idioma-toggle__text">English</span>
             </button>
+            <button
+                type="button"
+                class="tema-toggle tema-toggle--desktop"
+                data-theme-toggle
+                aria-label="Ativar modo escuro"
+                title="Ativar modo escuro"
+                aria-pressed="false">
+                <svg class="tema-icone tema-icone--lua" data-theme-icon="moon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"></path>
+                </svg>
+                <svg class="tema-icone tema-icone--sol" data-theme-icon="sun" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+                </svg>
+            </button>
         </div>
     </div>
 </header>
 <script src="i18n.js" defer></script>
 <script src="mobile.js" defer></script>
+<script src="tema.js" defer></script>

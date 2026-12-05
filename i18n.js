@@ -300,6 +300,10 @@
 
         translateDatabaseValues();
         updateLanguageButton();
+
+        if (typeof window.perdendoRefreshThemeLabels === "function") {
+            window.perdendoRefreshThemeLabels();
+        }
     }
 
     function ensureLanguageButton() {

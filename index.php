@@ -16,6 +16,7 @@ require_once "includes/login.php";
     <link rel="stylesheet" href="giftcards.css">
     <link rel="stylesheet" href="market.css">
     <link rel="stylesheet" href="mobile.css">
+    <link rel="stylesheet" href="tema.css">
 
     <meta name="description" content="Descubra os melhores jogos para PC, PlayStation, Xbox e Nintendo. Explore lançamentos, promoções, avaliações e encontre seu próximo game favorito." data-i18n-content="page.description">
 

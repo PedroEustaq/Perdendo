@@ -128,6 +128,7 @@ $editar = isset($_GET["editar"]) && editor();
     <link rel="stylesheet" href="sobre.css">
     <link rel="stylesheet" href="cabecalho.css">
     <link rel="stylesheet" href="mobile.css">
+    <link rel="stylesheet" href="tema.css">
 
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
