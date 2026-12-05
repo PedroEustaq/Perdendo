@@ -65,7 +65,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 </head>
 <body>
     <?php require_once "cabecalho.php"; ?>
-    <div id="corpo">
+    <div id="corpo" class="auth-layout">
         <?php
         echo $mensagem;
 

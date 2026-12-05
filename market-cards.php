@@ -51,7 +51,7 @@ while ($busca && ($jogo = pg_fetch_assoc($busca))) {
 
 if (!$exibiuJogo):
     ?>
-    <p class="catalogo-vazio" data-i18n="catalog.noResults">
+    <p class="catalogo-vazio" role="status" aria-live="polite" data-i18n="catalog.noResults">
         Nenhum jogo encontrado com esses filtros.
     </p>
 <?php endif; ?>

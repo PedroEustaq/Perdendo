@@ -101,7 +101,7 @@ if (!$reg) {
 </head>
 <body>
     <?php require_once "cabecalho.php"; ?>
-    <main id="corpo">
+    <main id="corpo" class="auth-layout">
         <?php
         echo $mensagem;
         require "user-edit-form.php";

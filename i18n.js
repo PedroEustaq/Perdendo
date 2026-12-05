@@ -26,6 +26,13 @@
             "page.newUserTitle": "Novo usuário | Perdendo",
             "page.editUserTitle": "Meus dados | Perdendo",
             "page.description": "Descubra os melhores jogos para PC, PlayStation, Xbox e Nintendo. Explore lançamentos, promoções, avaliações e encontre seu próximo game favorito.",
+            "error.notFoundTitle": "Jogo não encontrado",
+            "error.notFoundMessage": "Esse jogo não está disponível ou o endereço está incorreto.",
+            "error.generalTitle": "Não foi possível carregar esta página",
+            "error.generalMessage": "Ocorreu um problema ao carregar as informações. Tente novamente mais tarde.",
+            "error.databaseTitle": "Loja temporariamente indisponível",
+            "error.databaseMessage": "Não foi possível conectar ao banco de dados. Tente novamente em alguns instantes.",
+            "error.backHome": "Voltar à Central",
 
             "home.featured": "Em Destaque",
             "home.giftTitle": "O presente perfeito para qualquer jogador.",
@@ -117,6 +124,13 @@
             "page.newUserTitle": "New user | Perdendo",
             "page.editUserTitle": "My account | Perdendo",
             "page.description": "Discover the best games for PC, PlayStation, Xbox and Nintendo. Explore releases, deals, reviews, and find your next favorite game.",
+            "error.notFoundTitle": "Game not found",
+            "error.notFoundMessage": "This game is unavailable or the address is incorrect.",
+            "error.generalTitle": "This page could not be loaded",
+            "error.generalMessage": "Something went wrong while loading the information. Please try again later.",
+            "error.databaseTitle": "Store temporarily unavailable",
+            "error.databaseMessage": "We couldn't connect to the database. Please try again in a moment.",
+            "error.backHome": "Back to Home",
 
             "home.featured": "Featured",
             "home.giftTitle": "The perfect gift for every gamer.",
@@ -325,6 +339,65 @@
         return button;
     }
 
+    function showToast(message, type = "info") {
+        if (!message || !document.body) return;
+
+        let stack = document.getElementById("notificacaoStack");
+
+        if (!stack) {
+            stack = document.createElement("div");
+            stack.id = "notificacaoStack";
+            stack.className = "notificacao-stack";
+            stack.setAttribute("aria-label", currentLanguage === "pt" ? "Notificações" : "Notifications");
+            document.body.appendChild(stack);
+        }
+
+        const icons = {
+            info: "info",
+            erro: "error",
+            sucesso: "check_circle"
+        };
+
+        const toast = document.createElement("div");
+        toast.className = "notificacao-toast notificacao-toast--" + (icons[type] ? type : "info");
+        toast.setAttribute("role", type === "erro" ? "alert" : "status");
+        toast.setAttribute("aria-live", type === "erro" ? "assertive" : "polite");
+        toast.setAttribute("aria-atomic", "true");
+
+        const icon = document.createElement("span");
+        icon.className = "material-icons";
+        icon.setAttribute("aria-hidden", "true");
+        icon.textContent = icons[type] || icons.info;
+
+        const text = document.createElement("div");
+        text.className = "notificacao-toast__texto";
+        text.textContent = message;
+
+        const close = document.createElement("button");
+        close.type = "button";
+        close.className = "notificacao-toast__fechar";
+        close.setAttribute("aria-label", currentLanguage === "pt" ? "Fechar notificação" : "Close notification");
+        close.textContent = "×";
+
+        let timeoutId = null;
+
+        function dismiss() {
+            if (!toast.isConnected) return;
+
+            window.clearTimeout(timeoutId);
+            toast.classList.add("notificacao-toast--saindo");
+            window.setTimeout(() => toast.remove(), 220);
+        }
+
+        close.addEventListener("click", dismiss);
+        toast.append(icon, text, close);
+        stack.appendChild(toast);
+
+        timeoutId = window.setTimeout(dismiss, 6000);
+    }
+
+    window.perdendoNotify = showToast;
+
     function init() {
         const button = ensureLanguageButton();
 
@@ -346,7 +419,7 @@
             element.dataset.i18nAlertBound = "true";
             element.addEventListener("click", () => {
                 const message = translate(element.dataset.i18nAlert);
-                if (message) window.alert(message);
+                if (message) showToast(message, "info");
             });
         });
 

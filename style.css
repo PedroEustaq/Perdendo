@@ -411,3 +411,265 @@ button{
 .nav-link {
     color: #fff;
 }
+
+/* =========================================================
+   MENSAGENS DO SISTEMA
+   Erros, confirmações e avisos usam o mesmo componente visual.
+========================================================= */
+.mensagem {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    width: min(92%, 760px);
+    margin: 18px auto;
+    padding: 14px 16px;
+    border: 1px solid transparent;
+    border-left-width: 4px;
+    border-radius: 13px;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: left;
+    box-shadow: 0 7px 20px rgba(0, 0, 0, .055);
+}
+
+.mensagem > .material-icons {
+    flex: 0 0 21px;
+    margin-top: 1px;
+    font-size: 21px;
+    line-height: 1.2;
+}
+
+.mensagem__texto {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.mensagem.erro {
+    border-color: #f5c7c2;
+    border-left-color: #d92d20;
+    background: #fff4f2;
+    color: #8f2118;
+}
+
+.mensagem.sucesso {
+    border-color: #b8e5cc;
+    border-left-color: #16834a;
+    background: #f0fbf4;
+    color: #17633b;
+}
+
+.mensagem.aviso {
+    border-color: #f2d99a;
+    border-left-color: #c58a12;
+    background: #fff9e9;
+    color: #76520b;
+}
+
+/* Os formulários de conta mantêm os avisos acima do próprio formulário. */
+#corpo.auth-layout {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    width: min(calc(100% - 32px), 480px);
+    min-height: 0;
+    height: auto;
+    margin: clamp(24px, 7vh, 64px) auto 28px;
+    padding: 0;
+}
+
+#corpo.auth-layout > .mensagem {
+    align-self: stretch;
+    width: 100%;
+    margin: 0 0 16px;
+}
+
+#corpo.auth-layout > #formLogin,
+#corpo.auth-layout > .form-usuario,
+#corpo.auth-layout > #formEditarConta {
+    width: 100%;
+}
+
+#corpo.auth-layout > .form-usuario {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+#corpo.auth-layout #tableedit {
+    width: 100%;
+}
+
+.logout-layout {
+    width: min(92%, 760px);
+    margin: clamp(28px, 10vh, 90px) auto;
+}
+
+/* Notificações rápidas usadas por ações que ainda não têm fluxo próprio. */
+.notificacao-stack {
+    position: fixed;
+    z-index: 2000;
+    top: max(16px, env(safe-area-inset-top));
+    right: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: min(390px, calc(100vw - 36px));
+    pointer-events: none;
+}
+
+.notificacao-toast {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    padding: 14px 14px 14px 15px;
+    border: 1px solid #e7e7e7;
+    border-left: 4px solid #4b74b8;
+    border-radius: 14px;
+    background: #fff;
+    color: #292929;
+    box-shadow: 0 12px 34px rgba(0, 0, 0, .16);
+    font-size: 14px;
+    line-height: 1.45;
+    pointer-events: auto;
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity .2s ease, transform .2s ease;
+}
+
+.notificacao-toast--info {
+    border-left-color: #3974b8;
+}
+
+.notificacao-toast--erro {
+    border-left-color: #d92d20;
+}
+
+.notificacao-toast--sucesso {
+    border-left-color: #16834a;
+}
+
+.notificacao-toast > .material-icons {
+    flex: 0 0 21px;
+    font-size: 21px;
+}
+
+.notificacao-toast__texto {
+    flex: 1;
+    min-width: 0;
+}
+
+.notificacao-toast__fechar {
+    flex: 0 0 30px;
+    width: 30px;
+    min-width: 30px;
+    height: 30px;
+    min-height: 30px;
+    margin: -5px -5px 0 0;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #666;
+    font-size: 21px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.notificacao-toast__fechar:hover {
+    background: #f2f2f2;
+    color: #222;
+}
+
+.notificacao-toast--saindo {
+    opacity: 0;
+    transform: translateY(-8px);
+}
+
+@media (max-width: 600px) {
+    .mensagem {
+        width: 100%;
+        margin: 14px auto;
+        padding: 12px 13px;
+        border-radius: 11px;
+        font-size: 13px;
+    }
+
+    #corpo.auth-layout > .mensagem {
+        margin-bottom: 13px;
+    }
+
+    .notificacao-stack {
+        top: auto;
+        right: 12px;
+        bottom: max(12px, env(safe-area-inset-bottom));
+        left: 12px;
+        width: auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .notificacao-toast {
+        transition: none;
+    }
+}
+
+
+/* Página de erro do catálogo de jogos. */
+body.pagina-erro {
+    display: block;
+    min-height: 100vh;
+    padding: 1px 0;
+    background: #f6f6f7;
+}
+
+.estado-pagina {
+    width: min(calc(100% - 32px), 620px);
+    margin: clamp(36px, 10vh, 90px) auto;
+}
+
+.estado-pagina .mensagem {
+    width: 100%;
+    margin: 0 0 18px;
+    padding: 20px;
+}
+
+.estado-pagina .mensagem__texto h1 {
+    margin: 0 0 7px;
+    color: inherit;
+    font-size: clamp(19px, 4vw, 24px);
+    line-height: 1.25;
+}
+
+.estado-pagina .mensagem__texto p {
+    margin: 0;
+    color: inherit;
+    font-size: 14px;
+}
+
+.estado-voltar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid #dedede;
+    border-radius: 11px;
+    background: #fff;
+    color: #303030;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .2s ease, border-color .2s ease;
+}
+
+.estado-voltar:hover {
+    border-color: #d0d0d0;
+    background: #f0f0f0;
+}
+
+.estado-voltar .material-icons {
+    font-size: 19px;
+}

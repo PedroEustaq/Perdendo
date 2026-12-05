@@ -16,7 +16,7 @@ logout();
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 <body>
-    <div id="corpo">
+    <div id="corpo" class="logout-layout">
         <?php
         echo msg_sucesso("<span data-i18n='auth.logoutSuccess'>Logout bem sucedido</span>");
         ?>

@@ -22,8 +22,9 @@ if (!$conn) {
         exit(1);
     }
 
-    http_response_code(500);
-    die("Erro na conexão.");
+    error_log("Falha ao conectar ao banco de dados.");
+    require_once __DIR__ . "/funcoes.php";
+    renderizarErroPagina("database");
 }
 
 

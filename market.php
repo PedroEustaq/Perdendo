@@ -82,7 +82,7 @@ if (!$busca) {
     if ($isAjax) {
         http_response_code(500);
         header("Content-Type: text/html; charset=UTF-8");
-        echo '<p class="catalogo-erro" data-i18n="catalog.errorLoading">Não foi possível atualizar o catálogo. Tente novamente.</p>';
+        echo '<p class="catalogo-erro" role="alert" aria-live="assertive" data-i18n="catalog.errorLoading">Não foi possível atualizar o catálogo. Tente novamente.</p>';
         exit;
     }
 }
@@ -213,7 +213,7 @@ if ($isAjax) {
             <?php if ($busca): ?>
                 <?php require __DIR__ . "/market-cards.php"; ?>
             <?php else: ?>
-                <p class="catalogo-erro" data-i18n="catalog.errorLoading">Não foi possível carregar o catálogo. Tente novamente.</p>
+                <p class="catalogo-erro" role="alert" aria-live="assertive" data-i18n="catalog.errorLoading">Não foi possível carregar o catálogo. Tente novamente.</p>
             <?php endif; ?>
 
         </section>
@@ -302,7 +302,7 @@ if ($isAjax) {
                 } catch (erro) {
                     if (erro.name !== "AbortError" && requisicaoAtual === numeroRequisicao) {
                         console.error("Erro ao atualizar catálogo:", erro);
-                        catalogo.innerHTML = '<p class="catalogo-erro" data-i18n="catalog.errorLoading">Não foi possível atualizar o catálogo. Tente novamente.</p>';
+                        catalogo.innerHTML = '<p class="catalogo-erro" role="alert" aria-live="assertive" data-i18n="catalog.errorLoading">Não foi possível atualizar o catálogo. Tente novamente.</p>';
 
                         if (typeof window.perdendoApplyLanguage === "function") {
                             window.perdendoApplyLanguage();

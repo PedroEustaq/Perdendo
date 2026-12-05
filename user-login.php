@@ -52,7 +52,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
 <body>
     <?php require_once "cabecalho.php"; ?>
-    <div id="corpo">
+    <div id="corpo" class="auth-layout">
         <?php
         if ($loginErro) {
             echo msg_erro("<span data-i18n='auth.loginError'>Opa... confira seu usuário e senha.</span>");
@@ -62,7 +62,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         ?>
     </div>
 
-    <div class="login-aviso">
+    <div class="login-aviso" role="note">
         🎮 <span data-i18n="auth.demoAccess">Acesso Demo</span><br>
         <strong data-i18n="auth.username">Usuário:</strong> admin<br>
         <strong data-i18n="auth.password">Senha:</strong> admin

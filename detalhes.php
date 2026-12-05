@@ -5,8 +5,8 @@ require_once "includes/login.php";
 $id = $_GET['id'] ?? null;
 
 
-if (!$id) {
-    die("Jogo não encontrado");
+if (!is_string($id) || !ctype_digit($id)) {
+    renderizarErroPagina("not-found");
 }
 
 if ($_SERVER["REQUEST_METHOD"] == "POST" && editor()) {
@@ -33,7 +33,8 @@ $nota = $_POST["nota"];
     );
 
     if (!$resultado) {
-        die(pg_last_error($conn));
+        error_log("Falha ao atualizar jogo: " . pg_last_error($conn));
+        renderizarErroPagina("server");
     }
 
     header("Location: detalhes.php?id=$id");
@@ -45,12 +46,15 @@ $sql = "SELECT * FROM jogos WHERE cod = $1";
 
 $resultado = pg_query_params($conn, $sql, [$id]);
 
+if (!$resultado) {
+    error_log("Falha ao consultar jogo: " . pg_last_error($conn));
+    renderizarErroPagina("server");
+}
 
 $jogo = pg_fetch_assoc($resultado);
 
-
 if (!$jogo) {
-    die("Jogo não encontrado");
+    renderizarErroPagina("not-found");
 }
 
 
@@ -70,7 +74,8 @@ $sqlProdutora = "SELECT * FROM produtoras WHERE cod = $1";
 $resultaprodutora = pg_query_params($conn, $sqlProdutora, [$produtora]);
 
 if (!$resultaprodutora) {
-    die(pg_last_error($conn));
+    error_log("Falha ao consultar produtora do jogo: " . pg_last_error($conn));
+    renderizarErroPagina("server");
 }
 
 $tabela_produtora = pg_fetch_assoc($resultaprodutora);
@@ -84,7 +89,8 @@ $sqlPlataforma = "SELECT * FROM plataforma WHERE id = $1";
 $resultaplataforma = pg_query_params($conn, $sqlPlataforma, [$plataforma]);
 
 if (!$resultaplataforma) {
-    die(pg_last_error($conn));
+    error_log("Falha ao consultar plataforma do jogo: " . pg_last_error($conn));
+    renderizarErroPagina("server");
 }
 
 $tabela_plataforma = pg_fetch_assoc($resultaplataforma);
@@ -98,7 +104,8 @@ $sqlGenero = "SELECT * FROM generos WHERE cod = $1";
 $resultagenero = pg_query_params($conn, $sqlGenero, [$genero]);
 
 if (!$resultagenero) {
-    die(pg_last_error($conn));
+    error_log("Falha ao consultar gênero do jogo: " . pg_last_error($conn));
+    renderizarErroPagina("server");
 }
 
 $tabela_genero = pg_fetch_assoc($resultagenero);
