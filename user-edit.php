@@ -96,14 +96,17 @@ if (!$reg) {
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Anton+SC&family=Inter:opsz@14..32&family=Karla&family=Roboto:ital,wght@0,100..900;1,100..900&family=VT323&display=swap');
     </style>
+    <link rel="stylesheet" href="cabecalho.css">
+    <link rel="stylesheet" href="mobile.css">
 </head>
 <body>
+    <?php require_once "cabecalho.php"; ?>
     <main id="corpo">
         <?php
         echo $mensagem;
         require "user-edit-form.php";
         ?>
     </main>
-    <script src="i18n.js" defer></script>
+
 </body>
 </html>

@@ -122,6 +122,7 @@ if ($isAjax) {
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="cabecalho.css">
     <link rel="stylesheet" href="market.css">
+    <link rel="stylesheet" href="mobile.css">
 
     <meta name="description" content="Descubra os melhores jogos para PC, PlayStation, Xbox e Nintendo. Explore lançamentos, promoções, avaliações e encontre seu próximo game favorito." data-i18n-content="page.description">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">

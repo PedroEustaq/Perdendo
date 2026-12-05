@@ -45,10 +45,13 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             padding: 5px;
         }
     </style>
+    <link rel="stylesheet" href="cabecalho.css">
+    <link rel="stylesheet" href="mobile.css">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 
 <body>
+    <?php require_once "cabecalho.php"; ?>
     <div id="corpo">
         <?php
         if ($loginErro) {
@@ -65,7 +68,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         <strong data-i18n="auth.password">Senha:</strong> admin
     </div>
 
-    <script src="i18n.js" defer></script>
+
 </body>
 
 </html>
